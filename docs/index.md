@@ -25,3 +25,6 @@ features:
 ## Shared research record
 
 Start with the [business problem](./business.md), follow the [customer journey](./journey.md), then review the [proposed tests](./testing.md). The [submission audit](./submission.md) tracks the evidence that still needs a student or teammate. This written record covers discovery through December 4, 2026.
+
+
+[Review 2 plan — compare two ways to understand the same estimate](./plan.md)
