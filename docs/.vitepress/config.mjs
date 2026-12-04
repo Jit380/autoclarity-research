@@ -1,0 +1,20 @@
+import { defineConfig } from 'vitepress'
+
+const groups = [
+  ['Discovery', [['Business problem','business'], ['Competitive analysis','competition'], ['Market opportunities','opportunities'], ['Customer personas','personas'], ['Jobs to be done','jobs']]],
+  ['Design decisions', [['Design alternatives','alternatives'], ['Evidence and feature decisions','decisions'], ['Customer journey','journey'], ['Customer testing plan','testing']]],
+  ['Research record', [['AI quality control','ai'], ['Peer feedback','peer'], ['Team contributions','team'], ['Original sources','sources'], ['Submission and rubric audit','submission']]]
+]
+
+export default defineConfig({
+  title: 'AutoClarity',
+  description: 'Understanding the repair estimate before authorization | IS117 research',
+  base: '/autoclarity-research/',
+  appearance: false,
+  themeConfig: {
+    nav: [{text: 'Research', link: '/business'}, {text: 'Sources', link: '/sources'}, {text: 'Submission', link: '/submission'}],
+    sidebar: groups.map(([text, pages]) => ({ text, items: pages.map(([text, path]) => ({text, link: '/' + path})) })),
+    search: {provider: 'local'},
+    footer: {message: 'AutoClarity · IS117-005 · Research phase'}
+  }
+})

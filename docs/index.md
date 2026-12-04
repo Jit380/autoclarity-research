@@ -1,0 +1,27 @@
+---
+layout: home
+hero:
+  name: AutoClarity
+  text: Before you approve the repair.
+  tagline: An IS117 research case study on how drivers read an estimate, understand its costs and prepare for a conversation with their mechanic.
+  actions:
+    - theme: brand
+      text: Explore the research
+      link: /business
+    - theme: alt
+      text: Review the evidence
+      link: /competition
+features:
+  - title: Who already helps?
+    details: Three businesses approach the same conversation through pricing, inspection evidence and shop discovery.
+    link: /competition
+  - title: Which decision comes first?
+    details: Compare a guided review with an all-in-one dashboard using the same fictional estimate.
+    link: /alternatives
+  - title: What would change our minds?
+    details: Check eight feature proposals against their sources and the tests that could rule them out.
+    link: /decisions
+---
+## Shared research record
+
+Start with the [business problem](./business.md), follow the [customer journey](./journey.md), then review the [proposed tests](./testing.md). The [submission audit](./submission.md) tracks the evidence that still needs a student or teammate. This written record covers discovery through December 4, 2026.
