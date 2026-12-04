@@ -4,6 +4,8 @@ IS117-005 group discovery record for a proposed repair estimate explanation serv
 
 ## Read the record
 
+[Review 2 plan](docs/plan.md) covers the two designs, user stories, reviewer assignments and verification plan.
+
 Start with [the shared record](docs/index.md), [competitive matrix](docs/competition.md), [peer feedback](docs/peer.md), [contributions](docs/team.md) and [Canvas audit](docs/submission.md).
 
 [Live research website](https://jit380.github.io/autoclarity-research/) · [Publication verification](https://github.com/Jit380/autoclarity-research/issues/9)
@@ -14,7 +16,7 @@ Use Node 22, run `npm ci`, then `npm run docs:dev`. For a production preview, ru
 
 ## Repository guide
 
-- `docs/` contains the 15 research pages.
+- `docs/` contains the research pages and Review 2 plan.
 - `docs/.vitepress/` contains navigation, theme and styling.
 - `.github/workflows/pages.yml` builds on main and deploys the static site.
 - `.github/ISSUE_TEMPLATE/` contains the genuine peer feedback form.
