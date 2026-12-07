@@ -19,7 +19,7 @@ A driver may know that the brakes make noise or that the shop recommended a batt
 
 The diagram is an original static SVG with native HTML buttons and a labeled selector. A rotating 3D model would add weight and interaction complexity without helping the driver find one of the five covered parts. Locations are schematic. Symptoms serve as examples to explore, and several issues can cause the same symptom.
 
-The first Improve release used cost components without numeric ranges. Published references were reviewed December 7, 2026. Local rates, vehicle details, taxes, fees and related work vary. Partial education summaries remain on screen, while the existing saved record still uses the full itemized estimate schema.
+The first Improve release used cost components without numeric ranges. Published references were reviewed December 7, 2026. Local rates, vehicle details, taxes, fees and related work vary. At this stage, partial education summaries remained on screen while saved records used the full itemized estimate schema.
 
 ## Regression and independent testing
 
@@ -50,3 +50,13 @@ Desktop (1440 px) and mobile (390 px) Chromium screenshots were reviewed, includ
 ![Desktop screenshot showing the selected brakes system and its related repair](./assets/explorer-desktop.webp)
 
 ![Phone screenshot showing the vehicle diagram, viewpoint switcher and system list](./assets/explorer-mobile.webp)
+
+## From vehicle exploration to an estimate
+
+A driver who selected a part or symptom used to have to find the matching repair again before reviewing their quote. The vehicle explorer now passes the selected system, repair example and optional symptom into Dashboard A or Guided B. A symptom by itself opens a suggested inspection discussion so the customer can review a quote without assuming a diagnosis. Systems without a catalog price show possible cost components and a question for the mechanic.
+
+Both versions display the selected repair explanation, question choices and any available source-backed price guidance. The customer can record only the mechanic’s quoted total and save the question summary. Blank amounts show as **Unknown**. A confirmed zero charge shows as **$0.00**. Reconciliation still requires the full breakdown, and sourced ranges stay separate from the customer’s figures.
+
+Navigation back to the explorer restores the selected context. A connected draft stays in the same browser tab when the user returns to the review or switches layouts. Saved summaries can be reopened in either layout, and earlier complete estimates remain readable. Amounts and selected questions stay in browser storage. Only catalog IDs and the current diagram viewpoint travel in the URL.
+
+The proposed customer benefit is less re-entry and fewer forced assumptions about charges. Test it by starting with a brake symptom and a mechanic's total only, returning to the explorer, then reopening the saved summary. The existing `$164` complete-quote task remains the original A/B comparison. Independent customer testing remains open.
