@@ -1,18 +1,18 @@
 # Review 2 · AutoClarity plan
 
-**Decision for the team:** Should a first-time car owner review one repair at a time, with the total always in reach? Each teammate creates their own version. Use the guided and dashboard examples to explore the options, then compare the finished designs before choosing. Student and team approval is pending. Review deadline: **December 7, 2026, at 11:30 a.m. Eastern**.
+**Decision for the team:** Should a first-time car owner review one repair at a time, with the total always in reach? The official comparison uses the Dashboard-first and Guided consultation implementations. Teammates can bring ideas from their own designs into either version. Student and team approval is pending. Review deadline: **December 7, 2026, at 11:30 a.m. Eastern**.
 
 ## Customer and finish line
 
 A first-time owner receives a confusing written estimate. Before calling the mechanic back, they want to explain the recommended work, account for the costs and ask an informed question. At the finish they can reopen a readable summary that contains the shop’s repair label, its plain-language meaning, itemized charges, the total and their chosen questions.
 
-Use the same fictional Shop A estimate for both sketches: cabin air filter replacement, $48 parts, $108 labor, $8 fee, **$164 total**. A useful question is “How did you calculate the $108 labor charge?” The mechanic assesses necessity and vehicle safety. The customer’s final action in this demo is to save their questions.
+Use the same fictional Shop A estimate for both sketches: cabin air filter replacement, $48 parts, $108 labor, $8 fee, **$164 total**. A useful question is “How did you calculate the $108 labor charge?” The mechanic assesses necessity and vehicle safety. The task ends when the customer refreshes and retrieves the exact saved repair, amounts and questions.
 
 | What the sources show | What we still assume | Consequence for this plan |
 |---|---|---|
 | AAA links a dictionary. RepairPal offers vehicle- and location-specific price ranges. | A driver benefits from seeing a definition beside their own quote. | Keep the shop's label beside a short explanation. Show only the demo amounts the driver enters. |
 | Tekmetric describes shops sending inspection findings and estimates. | Someone receiving a quote wants help preparing their response. | End with a question the driver can explain in their own words. |
-| FTC guidance describes the condition, parts and anticipated labor on a written estimate. | A novice will accurately copy those fields and find the effort worthwhile. | Include a fee field and reconcile the sum against the printed fixture. Compare manual entry with a simple question checklist if entry causes repeated errors. |
+| FTC guidance describes the condition, parts and anticipated labor on a written estimate. | A novice will accurately copy those fields and find the effort worthwhile. | Include a fee field for our fictional $8 exercise charge and reconcile the sum against the printed fixture. The FTC guidance supports parts and labor and gives no basis for that fictional amount. Compare manual entry with a simple question checklist if entry causes repeated errors. |
 
 The experienced-owner persona prioritizes comparing two offers. The first-time owner gives us a smaller first task with an observable outcome: explaining one repair before calling the shop. This audience is a proposed choice based on task fit. [Competitive analysis](./competition.md) · [Customer personas](./personas.md) · [Original sources and dates](./sources.md)
 
@@ -68,7 +68,7 @@ Every story uses the first-time owner as the customer. The walkthroughs below ar
 
 ## Pages, tools and data
 
-**Clickable site proposal:** Start offers New demo and Saved estimate. New demo opens either the dashboard or the guided steps; both lead to the same Review summary. Saved estimate opens that summary in read mode with Clear and Start again. A Home link is available from each view. Browser refresh at entry must make Saved estimate easy to find. Use one GitHub Pages entry document and hash links for views so deep links can be refreshed on static hosting.
+**Clickable site proposal:** Start offers New demo and Saved estimate. New demo opens either the dashboard or the guided steps; both lead to the same Review summary. Saved estimate opens that summary in read mode with Clear and Start again. A Home link is available from each view. Browser refresh at entry must make Saved estimate easy to find. Use a separate static HTML entry for each view in the application repository so direct URLs work after refresh.
 
 **Build boundary:** Plan one repair per estimate, two reviewed repair choices (cabin air filter and wiper blade replacement), three charge fields and one saved fictional estimate. Defer multi-shop matching, document scanning, uploads, live pricing, generative diagnosis and accounts or backend services. The demo offers education and arithmetic. It takes no payments or repair authorizations and makes no medical, mechanical-necessity or safe-to-drive determination.
 
@@ -77,7 +77,7 @@ Every story uses the first-time owner as the customer. The walkthroughs below ar
 | HTML and CSS | Semantic form labels, currency fields, question checkboxes, readable summary and responsive layout. |
 | JavaScript | Keep in-progress input in memory, validate decimal strings, convert to integer cents, sum charges, compare against quoted total, update the view and manage explicit save/load/clear. |
 | Reviewed JSON | Stable repair ID, shop label, short explanation, original source URL, review date, reviewer and allowed question IDs with wording. Check each definition against the source before release. Hold unverified entries out of the selector. |
-| Hosting | Static files on GitHub Pages. VitePress continues to serve the research record. |
+| Hosting | Static HTML, CSS, JS and JSON live in [autoclarity](https://github.com/Jit380/autoclarity) and deploy to the [application site](https://jit380.github.io/autoclarity/). [autoclarity-research](https://github.com/Jit380/autoclarity-research) publishes this academic record with VitePress. |
 
 React or Vue could share form and summary components across many routes, but would add a build dependency and framework state management to the customer demo. Two layouts using one small data model can share the same plain JavaScript validation and rendering rules. Reconsider a framework if the number of editable repairs or simultaneous views grows.
 
@@ -101,15 +101,9 @@ Save only these fields at the customer’s request. Compute the displayed total 
 
 ## Responsibilities and independent review
 
-Each teammate owns one complete AutoClarity design. Everyone uses the same first-time owner, fictional $164 estimate and finish line. Each designer chooses their own layout, wording and navigation and can continue while peer feedback is pending.
+Teammates can explore individual designs. The official Version A dashboard and Version B guided consultation use the same fixture, catalog, calculation, storage and finish line. Each teammate records their actual work and a different reviewer in the [contribution record](./team.md). Verified plan review: Mayumi Zurita (@mayumizurita) independently opened the FTC source and challenged the comparison and question assumptions. [Research issue #11](https://github.com/Jit380/autoclarity-research/issues/11)
 
-### How the team will choose
-
-1. Each designer shares a link to their version. A different teammate tries the same task without coaching: explain the repair, account for the $164, choose a question, save, refresh and reopen.
-2. Record the version, reviewer, completion time, errors and any help needed in the results table. Record keyboard and phone issues. Leave untested interactions marked pending.
-3. Compare which versions let the customer finish accurately and independently. Use time to distinguish successful attempts. Discuss the tradeoffs, choose the strongest design together and link the evidence and reasoning in [issue #4](https://github.com/Jit380/autoclarity-research/issues/4).
-
-Use the [contribution record](./team.md) for each person's actual design link, peer feedback and revisions as they become available. The winning design and reviewer results are pending.
+Invite a student outside the group who has never seen the Plan or fictional estimate to attempt both versions without coaching. Clear demo data between attempts and alternate starting order across additional participants. Judge accurate, unaided completion and teach-back first. Use time and correction errors to compare successful attempts. Keep teammate walkthroughs separate from outside-student results. [Independent A/B issue](https://github.com/Jit380/autoclarity/issues/1)
 
 ## AI planning decision log
 
@@ -129,14 +123,14 @@ Read each row as a separate decision. The proposed revisions below await student
 - **Privacy and recovery:** Inspect the localStorage record against the allowlist. Try blocked storage, malformed JSON, an unknown version and an obsolete repair. Confirm clear affects only the demo key, and refresh after clear shows no saved record.
 - **One measurement — customer task completion time:** Start a stopwatch when the participant sees the quote and task. Stop when they reopen the saved summary after refresh. Alternate A/B order across participants and use equivalent fictional amounts on the second trial to reduce recall. Record elapsed seconds, assistance, errors and success. Success requires the correct total, a plain-language repair explanation, an appropriate question and successful retrieval. Record unsuccessful attempts separately. Compare times among successful unaided attempts alongside failure counts.
 
-| Participant code | Design and trial order | Device / input | Seconds | Success? | Errors or assistance |
-|---|---|---|---:|---|---|
-| | | | | | |
-| | | | | | |
+| Tester | Outside team? | Saw Plan / fixture before? | Version / order | Seconds | Accurate? | Errors / help | Teach-back | Saved / retrieved? | Preference and reason |
+|---|---|---|---|---:|---|---|---|---|---|
+| | | | A | | | | | | |
+| | | | B | | | | | | |
 
 ## Peer review and release
 
-A teammate should use [issue #4](https://github.com/Jit380/autoclarity-research/issues/4) to explain the customer task in their own words, compare A and B, open one original source, challenge an assumption and propose an improvement. [Issue #7](https://github.com/Jit380/autoclarity-research/issues/7) tracks the earlier research challenge. Real feedback, student disposition, approval and reviewer retest are pending. No roleplay is counted as feedback.
+A teammate should use [issue #4](https://github.com/Jit380/autoclarity-research/issues/4) to explain the customer task in their own words, compare A and B, open one original source, challenge an assumption and propose an improvement. [Issue #7](https://github.com/Jit380/autoclarity-research/issues/7) tracks the earlier research challenge. Mayumi Zurita completed the initial review in [issue #11](https://github.com/Jit380/autoclarity-research/issues/11). Team selection and the reviewer retest are pending.
 
 For each response, record the feedback, choose **fix / investigate / save for later / decline**, give the reason, link the issue-bearing commit or PR, ask the original reviewer to retry, then record the verified resolution. Keep unresolved issues open. If a reviewer is unavailable before the deadline or the required review scope is unclear, document the attempt and contact Professor Williams for guidance.
 
@@ -153,4 +147,4 @@ The planning PR is the review copy. After student/team approval, merge the revie
 
 **Two-minute presentation:** Show the $164 estimate and ask what the driver needs before phoning the shop. Trace that same quote through the dashboard and the guided screens. Show the $8 difference when the fee is missing. Explain why the team proposes a reviewed glossary and a small local save record. Finish with the timed refresh-and-reopen test and the assumption the reviewer challenged, once received.
 
-**Canvas summary:** AutoClarity’s Review 2 plan compares a dashboard and a guided walkthrough for a first-time owner reviewing one fictional estimate. Both routes produce a repair explanation, itemized total and questions for a mechanic, then save and reopen that summary. Five user stories specify normal and error cases. Each teammate creates their own design, then the team compares the versions using the same customer task, keyboard, phone, privacy and timed checks. Peer feedback, design selection and publication verification are pending.
+**Canvas summary:** AutoClarity’s Review 2 plan compares a dashboard and a guided walkthrough for a first-time owner reviewing one fictional estimate. Both routes produce a repair explanation, itemized total and questions for a mechanic, then save and reopen that summary. Five user stories specify normal and error cases. Teammates can explore individual designs. The official comparison evaluates Dashboard-first and Guided consultation using the same customer task, keyboard, phone, privacy and timed checks. Peer feedback, design selection and publication verification are pending.
