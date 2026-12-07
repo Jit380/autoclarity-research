@@ -19,10 +19,34 @@ A driver may know that the brakes make noise or that the shop recommended a batt
 
 The diagram is an original static SVG with native HTML buttons and a labeled selector. A rotating 3D model would add weight and interaction complexity without helping the driver find one of the five covered parts. Locations are schematic. Symptoms serve as examples to explore, and several issues can cause the same symptom.
 
-No numeric averages or ranges are presented in the app. Published references were reviewed December 7, 2026. Local rates, vehicle details, taxes, fees and related work vary. Partial education summaries remain on screen, while the existing saved record still uses the full itemized estimate schema.
+The first Improve release used cost components without numeric ranges. Published references were reviewed December 7, 2026. Local rates, vehicle details, taxes, fees and related work vary. Partial education summaries remain on screen, while the existing saved record still uses the full itemized estimate schema.
 
 ## Regression and independent testing
 
 The original Build A/B screenshots and Lighthouse measurements document that release. This revision adds browser checks for education mode, returning to entered charges, map selection, narrow-screen layout, automated accessibility and handoff to A and B. Run `npm test` and `npm run browser` from the [application repository](https://github.com/Jit380/autoclarity). The independent A/B test and team design decision remain open. A useful follow-up is an uncoached task using only a repair name to see whether the driver can prepare a specific question. [Independent test issue](https://github.com/Jit380/autoclarity/issues/1)
 
 **Verified locally:** 20 unit tests and 13 browser scenarios passed. Automated checks passed for both estimate journeys, exact save and retrieval, recovery, both education paths, and the parts map at 320 px. Axe reported zero violations for the tested views after the map marker names were updated to include their visible numbers. The VitePress build passed.
+
+## Product redesign
+
+The first Improve release added a five-part map and an education mode. This iteration addresses a separate customer problem: a first-time driver may arrive with a warning light, a confusing recommendation, an estimate or simple curiosity. The home page now gives each starting point its own entry. The quoted estimate task and storage rules continue to apply to both A/B versions.
+
+### Vehicle explorer
+
+[Vehicle explorer](https://jit380.github.io/autoclarity/explore.html) uses original side and overhead SVG schematics, synchronized hotspots and a labeled system list. Selecting a system shows how it works, clues a technician might investigate, an example service, the scope of that work and a question to ask. The [symptom entry](https://jit380.github.io/autoclarity/explore.html?start=symptom#symptom-guide) begins with a choice such as a warning light, noise or vibration, then surfaces several relevant systems. These relationships are educational prompts and require professional evaluation.
+
+Two views expose component positions with small assets and keyboard-operable buttons. They also avoid requiring drag gestures or WebGL. The vehicle photograph on the homepage is an original AI-generated illustration of an unbranded car. The explorer graphics and interface are custom SVG and CSS.
+
+### Pricing decision
+
+The earlier Improve iteration intentionally omitted numbers. In this revision, three repair-specific references have a dated published U.S. range. They cover **brake pad replacement, 12-volt battery replacement and engine air filter replacement**. The app shows the original publisher, source update date (September 3, 2026), and verification date (December 7, 2026), and explains that vehicle year, make, model, ZIP and shop affect pricing. Taxes, fees and related work are excluded from these published ranges. The quote calculator still uses customer-entered numbers. [Brake pads](https://repairpal.com/estimator/brake-pad-replacement-cost) · [Battery](https://repairpal.com/estimator/battery-replacement-cost) · [Engine air filter](https://repairpal.com/estimator/air-filter-replacement-cost)
+
+The remaining systems describe possible parts, labor and diagnostic charges. The FTC guidance supports requests for a written breakdown and clarification about diagnostic fees. System examples draw on AAA’s maintenance and component references. The hypothesis that this layout improves driver understanding needs independent testing. [FTC repair guidance](https://consumer.ftc.gov/articles/0211-auto-repair-basics) · [AAA vehicle maintenance checklist](https://member.acg.aaa.com/content/dam/acg/pdfs/driving-safety/distance-learning/car-care-and-maintenance/Vehicle_Maintenance_Checklist.pdf)
+
+### Interface and regression evidence
+
+Desktop (1440 px) and mobile (390 px) Chromium screenshots were reviewed, including homepage, explorer, dashboard and guided review. The review led to a more contained phone hero and bringing the symptom choices forward for customers entering from that route. Keyboard and mobile browser checks covered viewpoint changes, system selection, source-linked price guidance, symptom-to-system navigation and handoff into either review. The local suite passed 20 unit tests and 13 browser scenarios. Independent student feedback and physical-device testing remain open.
+
+![Desktop screenshot showing the selected brakes system and its related repair](./assets/explorer-desktop.webp)
+
+![Phone screenshot showing the vehicle diagram, viewpoint switcher and system list](./assets/explorer-mobile.webp)
