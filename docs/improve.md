@@ -60,3 +60,28 @@ Both versions display the selected repair explanation, question choices and any 
 Navigation back to the explorer restores the selected context. A connected draft stays in the same browser tab when the user returns to the review or switches layouts. Saved summaries can be reopened in either layout, and earlier complete estimates remain readable. Amounts and selected questions stay in browser storage. Only catalog IDs and the current diagram viewpoint travel in the URL.
 
 The proposed customer benefit is less re-entry and fewer forced assumptions about charges. Test it by starting with a brake symptom and a mechanic's total only, returning to the explorer, then reopening the saved summary. The existing `$164` complete-quote task remains the original A/B comparison. Independent customer testing remains open.
+
+## Repair price intelligence
+
+The earlier review reconciled charges the customer already understood. A customer with only a repair name and a total still needed a way to judge what to ask about. Dashboard A now shows a price comparison beside the repair explanation. Guided B presents that same comparison after repair selection. In both, the itemized calculator is optional, and totals and decision notes can be saved.
+
+### Source and comparison rules
+
+The shared catalog has 18 common services, including 16 with RepairPal's published U.S. ranges, updated September 3 and checked December 7, 2026. The original source, repair scope, geography and exclusions are recorded on each priced entry. Tire and wiper replacement have guidance on scope and cost components without a numeric range. The national range never changes with the year, make and model fields. Those fields describe the customer's vehicle and help organize a comparison, while the external estimator can account for vehicle and location. Anchoring on a range that excludes taxes, fees or related repairs remains a risk to test. [RepairPal estimator](https://repairpal.com/estimator)
+
+The spectrum shows the published band and the mechanic's total. The stated difference is measured from the nearest edge in integer cents. A difference can reflect labor rates, omitted work, quantities, parts, diagnostics or fees. It is a reason to ask for the scope in writing. The quote table compares up to two entered quotes and identifies the lower one only after the customer confirms comparable work, quantities, taxes and fees. Parts and warranty are visible so customers can weigh those terms separately.
+
+The alternatives guide covers independent shops and dealerships, OEM and aftermarket parts, remanufactured options, repair versus replacement, and second opinions. The ZIP link opens an external map search after validation and never persists the ZIP. Consumer questions address unclear fees, inspection evidence, unclear parts or warranty, additional-work approval and pressure. [FTC Auto Repair Basics](https://consumer.ftc.gov/articles/0211-auto-repair-basics) · [AAA shop locator](https://www.aaa.com/autorepair/)
+
+Unlike a pricing lookup that ends with a range, this experience brings the range, the customer's quotes, repair scope, questions and next steps together. The app stores the customer's vehicle selection, quotes and questions in the browser. It can reopen earlier saved estimates. It has no live shop prices or listings.
+
+### What remains to verify with students
+
+| Criterion | Evidence and pending validation |
+|---|---|
+| Complete | A and B share catalog, benchmark, quote comparison and decision summary. The original full estimate remains in the advanced workflow. |
+| Thoughtful | A published range has limited scope. Test whether customers recognize those limits before interpreting a difference. |
+| Checked | Automated checks cover boundaries, comparable-scope confirmation, keyboard, narrow viewports and save/reload. Independent testing and Mayumi's retest remain open. |
+| Understood | Demonstrate a brake pad quote above the benchmark, compare a second quote for the same axle, and explain why a cheaper price can carry different warranty terms. Students should explain their own contributions. |
+
+Use the independent A/B issue for the same customer task in both layouts, and keep the existing peer record open until the reviewer reports results. [Independent test](https://github.com/Jit380/autoclarity/issues/1) · [Peer feedback and retest](https://github.com/Jit380/autoclarity-research/issues/11)

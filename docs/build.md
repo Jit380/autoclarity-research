@@ -80,3 +80,5 @@ Open the $164 fixture, explain the first-time owner’s task, then demonstrate b
 [Review 4 — Start with what you know](./improve.md) documents the newer education path and car parts map.
 
 [The connected estimate review](./improve.md#from-vehicle-exploration-to-an-estimate) adds a path from the explorer into both published versions and supports saving a total with unknown line items. This revision extends the built demo's original complete-quote task.
+
+[Repair price intelligence](./improve.md#repair-price-intelligence) documents the later Improve revision. Dashboard A and Guided B now share a quote-total-first benchmark and a comparable quotes table. The original itemized task remains available through the advanced calculator.
