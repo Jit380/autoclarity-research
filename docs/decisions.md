@@ -14,3 +14,6 @@ Each status is a recommendation for the team's research backlog. “Accept for t
 | Guidance encourages retaining estimate records | [FTC](https://consumer.ftc.gov/articles/0211-auto-repair-basics) | A separate printout would be carried into the discussion | Printable summary of questions and quoted items | Offer paper and on-screen summaries. Observe which participants actually use | Defer pending observed demand |
 
 The strongest first test joins an original line, a reviewed explanation and one question. Each additional feature must improve a specific task enough to justify its input and navigation costs.
+
+
+**Fixture provenance.** The FTC guidance supports showing parts and anticipated labor and suggests asking about approval thresholds and diagnostic charges. The $8 demo fee is fictional and exists to test whether users notice a mismatch.

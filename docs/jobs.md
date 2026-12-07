@@ -10,3 +10,6 @@
 | A second quote arrives | Check whether the same work is included | Driver identifies the unmatched item before comparing prices |
 
 **Stopping point.** A prepared conversation with the mechanic. The research does not evaluate whether a repair is necessary. [Customer journey](./journey.md)
+
+
+**Demo finish line.** Explain the repair, reconcile the charges, select questions, save, refresh and retrieve the exact summary.

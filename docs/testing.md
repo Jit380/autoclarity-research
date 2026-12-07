@@ -28,3 +28,6 @@ Recruit first-time owners and a smaller contrasting group familiar with quotes. 
 | “Repeat the review using only the keyboard.” | Using Tab, Shift+Tab, Enter and Space, reach each step, go back and return with values preserved, visible focus and zero traps |
 
 Phone and keyboard checks that depend on working controls await a later approved prototype. Compare task completion and teach-back before speed. Record raw counts and denominators for each design. A repeated transcription error warrants changing entry before adding features. A keyboard trap blocks selection of that version. No participant results have been collected.
+
+
+The $8 fee is fictional demo data created for the reconciliation exercise. The FTC source describes written estimates, parts and labor. The demo task ends when the participant reopens the exact saved summary after refreshing.
