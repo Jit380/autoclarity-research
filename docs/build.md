@@ -76,3 +76,5 @@ Open the $164 fixture, explain the first-time owner’s task, then demonstrate b
 | Understood | Demo walkthrough and JavaScript explanation prepared. Each member should show their own contribution and cross-check. |
 
 **Canvas summary.** AutoClarity compares a dashboard and guided consultation for the same fictional repair estimate. Both versions help a first-time owner explain the repair, reconcile costs, choose questions and retrieve a saved summary after refresh. The Build record includes the links, actual screenshots, test evidence and changes prompted by peer review. Independent A/B testing and the team launch decision are pending.
+
+[Review 4 — Start with what you know](./improve.md) documents the newer education path and car parts map.

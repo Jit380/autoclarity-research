@@ -30,3 +30,5 @@ Start with the [business problem](./business.md), follow the [customer journey](
 [Review 2 plan — compare two ways to understand the same estimate](./plan.md)
 
 [Review 3 Build A/B and test evidence](./build.md) · [AutoClarity application](https://jit380.github.io/autoclarity/)
+
+[Review 4 — Start with what you know](./improve.md) documents the newer education path and car parts map.
