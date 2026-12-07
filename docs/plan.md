@@ -1,6 +1,6 @@
 # Review 2 · AutoClarity plan
 
-**Decision for the team:** Should a first-time car owner review one repair at a time, with the total always in reach? Compare that guided route with a dashboard before choosing. Student and team approval is pending. Review deadline: **December 7, 2026, at 11:30 a.m. Eastern**.
+**Decision for the team:** Should a first-time car owner review one repair at a time, with the total always in reach? Each teammate creates their own version. Use the guided and dashboard examples to explore the options, then compare the finished designs before choosing. Student and team approval is pending. Review deadline: **December 7, 2026, at 11:30 a.m. Eastern**.
 
 ## Customer and finish line
 
@@ -101,15 +101,15 @@ Save only these fields at the customer’s request. Compute the displayed total 
 
 ## Responsibilities and independent review
 
-These are proposed assignments using the three roster slots in the research record. Names, availability and assignments require team confirmation. Each slot owns one design, coding or test task per row group and reviews another member’s work. If members build individual interpretations later, each uses the same fixture, task, summary and checks so the designs remain comparable.
+Each teammate owns one complete AutoClarity design. Everyone uses the same first-time owner, fictional $164 estimate and finish line. Each designer chooses their own layout, wording and navigation and can continue while peer feedback is pending.
 
-| Slot · name · GitHub | Design owned | Coding owned after approval | Testing owned | Different reviewer for these tasks | Actual contribution and evidence |
-|---|---|---|---|---|---|
-| A · name pending · Jit380 | Dashboard and mobile sketch | Cost form and reconciliation | Save, refresh and clear | B | Pending self-report · [team record](./team.md) |
-| B · name and handle pending | Guided steps and focus order | Verified repair catalog and question selection | Cost validation and mismatch | C | Pending self-report · [team issue](https://github.com/Jit380/autoclarity-research/issues/8) |
-| C · name and handle pending | Summary and saved/empty states | Summary, storage and retrieval | Keyboard, phone and timed walkthroughs | A | Pending self-report · [team issue](https://github.com/Jit380/autoclarity-research/issues/8) |
+### How the team will choose
 
-Record each actual contributor, source checked, artifact or commit, reviewer and retest in issue #8. A planned assignment gives no completion credit.
+1. Each designer shares a link to their version. A different teammate tries the same task without coaching: explain the repair, account for the $164, choose a question, save, refresh and reopen.
+2. Record the version, reviewer, completion time, errors and any help needed in the results table. Record keyboard and phone issues. Leave untested interactions marked pending.
+3. Compare which versions let the customer finish accurately and independently. Use time to distinguish successful attempts. Discuss the tradeoffs, choose the strongest design together and link the evidence and reasoning in [issue #4](https://github.com/Jit380/autoclarity-research/issues/4).
+
+Use the [contribution record](./team.md) for each person's actual design link, peer feedback and revisions as they become available. The winning design and reviewer results are pending.
 
 ## AI planning decision log
 
@@ -146,11 +146,11 @@ The planning PR is the review copy. After student/team approval, merge the revie
 
 | Category | Evidence ready for review | Remaining evidence |
 |---|---|---|
-| Complete · 25 | Two routes, shared finish line, five stories, storage contract, role assignments and test plan | Confirm people and assignments; verify publication after approval |
+| Complete · 25 | Two routes, shared finish line, five stories, storage contract and a common test for each design | Record individual versions, compare them and verify publication after approval |
 | Thoughtful · 25 | Decisions trace to original research and specify when the alternative would win | Students explain their final choice and tradeoff |
 | Checked · 25 | Invalid-input cases, privacy checks and timed protocol specified | Genuine peer response, linked disposition and reviewer verification |
 | Understood · 25 | Walkthrough below ties the fixture to the decisions | Each teammate explains their own work; peer restates the task |
 
 **Two-minute presentation:** Show the $164 estimate and ask what the driver needs before phoning the shop. Trace that same quote through the dashboard and the guided screens. Show the $8 difference when the fee is missing. Explain why the team proposes a reviewed glossary and a small local save record. Finish with the timed refresh-and-reopen test and the assumption the reviewer challenged, once received.
 
-**Canvas summary:** AutoClarity’s Review 2 plan compares a dashboard and a guided walkthrough for a first-time owner reviewing one fictional estimate. Both routes produce a repair explanation, itemized total and questions for a mechanic, then save and reopen that summary. Five user stories specify normal and error cases. The plan assigns owners and independent reviewers and defines keyboard, phone, privacy and timed checks. The guided route is proposed for team approval. Peer feedback, roster confirmation and publication verification remain pending at this review stage.
+**Canvas summary:** AutoClarity’s Review 2 plan compares a dashboard and a guided walkthrough for a first-time owner reviewing one fictional estimate. Both routes produce a repair explanation, itemized total and questions for a mechanic, then save and reopen that summary. Five user stories specify normal and error cases. Each teammate creates their own design, then the team compares the versions using the same customer task, keyboard, phone, privacy and timed checks. Peer feedback, design selection and publication verification are pending.
