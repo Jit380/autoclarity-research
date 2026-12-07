@@ -85,3 +85,11 @@ Unlike a pricing lookup that ends with a range, this experience brings the range
 | Understood | Demonstrate a brake pad quote above the benchmark, compare a second quote for the same axle, and explain why a cheaper price can carry different warranty terms. Students should explain their own contributions. |
 
 Use the independent A/B issue for the same customer task in both layouts, and keep the existing peer record open until the reviewer reports results. [Independent test](https://github.com/Jit380/autoclarity/issues/1) · [Peer feedback and retest](https://github.com/Jit380/autoclarity-research/issues/11)
+
+## Final interface refinement
+
+The explorer keeps the vehicle diagram prominent. Each selected system shows a short explanation and related services with published prices where available. Inspection clues, mechanic questions and full service details open on demand.
+
+Dashboard A and Guided B start the pricing step with the national reference range, quote total and spectrum. Vehicle details, source scope, repair alternatives and the itemized calculator are expandable. Short labels keep the path from vehicle to repair, cost and options readable. The original fictional $164 quote is available in a disclosure for the A/B task.
+
+Charcoal and soft off-white are the base. Electric blue marks the hero and active controls, lighter blue keeps small interactive text readable, and comparison results use muted green or amber alongside written status. Chromium screenshots at 1440 and 390 pixels were reviewed for the homepage, explorer and quote screen. Automated checks cover mobile layout, keyboard, accessible disclosures and quote and save workflows. The independent A/B test and Mayumi’s retest remain open. [A/B test](https://github.com/Jit380/autoclarity/issues/1) · [Peer retest](https://github.com/Jit380/autoclarity-research/issues/11)
