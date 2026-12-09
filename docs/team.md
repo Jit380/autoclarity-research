@@ -4,7 +4,7 @@ Enter only work the named person can explain and link. Proposed roles are prompt
 
 | Member | GitHub | Responsibility | Actual work completed | Sources personally checked | Assumptions challenged | Decisions contributed | Issues, commits or PRs |
 |---|---|---|---|---|---|---|---|
-| Account owner's name pending confirmation | Jit380 | Pending assignment | Pending self-report | Pending | Pending | Pending | Pending |
+| Jit Patel | Jit380 | Project direction and implementation | Jit380 authored saved-quote comparison and dashboard ZIP discovery changes. | FTC Repair Charges, recorded in the [peer response](https://github.com/Jit380/autoclarity-research/issues/11#issuecomment-7477983363) | Checked the fictional fee against the original guidance. | Chose the project direction and requested independent design exploration. | [Saved Estimate PR #9](https://github.com/Jit380/autoclarity/pull/9) · [Dashboard PR #10](https://github.com/Jit380/autoclarity/pull/10) · [Implementation commit](https://github.com/Jit380/autoclarity/commit/81e7361f1288158ca4680f99bfb8bf0e6ff209af) |
 | Teammate name pending | Pending | Pending assignment | Pending | Pending | Pending | Pending | Pending |
 | Teammate name pending | Pending | Pending assignment | Pending | Pending | Pending | Pending | Pending |
 
