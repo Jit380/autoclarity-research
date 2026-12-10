@@ -12,4 +12,6 @@ All seven pages below were accessed December 4, 2026. “Undated” means a publ
 | [FTC Auto Repair Basics](https://consumer.ftc.gov/articles/0211-auto-repair-basics) | August 2012 | Repair Charges and written estimate guidance | Independent consumer guidance |
 | [NJ Attorney General settlement release](https://www.nj.gov/oag/newsreleases10/pr20100503a.html) | May 3, 2010 | Allegations, no admission and agreed business practices | Government record of one enforcement matter |
 
+Tekmetric’s claims about approval speed, close rates and customer revenue were excluded from the evidence used to evaluate product outcomes. Mayumi’s [source and price check](https://github.com/Jit380/autoclarity-research/issues/2#issuecomment-7573997697) also shows how benchmark ranges can differ with scope and inclusions. [Response](https://github.com/Jit380/autoclarity-research/issues/2#issuecomment-7575139004)
+
 For a peer check, open the original page, locate the named section and record exactly where the research moves from evidence to assumption. [Peer feedback record](./peer.md)
